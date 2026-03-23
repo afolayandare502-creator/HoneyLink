@@ -65,6 +65,8 @@ const styles =  StyleSheet.create({
 
 
 
+
+
   // NOTE!!!: Group 2 Places your styles here
   container: {
     flex: 1,
@@ -245,7 +247,39 @@ const styles =  StyleSheet.create({
     fontWeight: '700',
   },
 
+  
+
+  // --- Profile UI Styles by Dare(Group 2) ---
+  headerRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    width: '100%',
+    paddingHorizontal: 20,
+    marginTop: 10,
+    marginBottom: 20,
+  },
+  profileTitle: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: '#000',
+  },
+  editButton: {
+    fontSize: 16,
+    color: '#888',
+  },
+  backButton: {
+    padding: 5,
+  },
+
+
   // ------------------Group 2 styles End-------------------
+
+
+
+
+
+
 
 
   // NOTE!!!: Group 3 has been refactored for clarity and responsiveness.
