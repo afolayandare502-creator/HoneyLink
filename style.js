@@ -38,4 +38,24 @@ export default StyleSheet.create({
     color: '#666',
     marginTop: 5,
   },
+
+
+  matchHeaderContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    width: '100%',
+    paddingHorizontal: 20,
+    marginTop: 10,
+    marginBottom: 20,
+  },
+  matchHeaderTitle: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: '#000',
+    textAlign: 'center',
+  },
+  matchBackButton: {
+    padding: 5,
+  },
 })
